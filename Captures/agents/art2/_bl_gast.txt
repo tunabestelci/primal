@@ -1,0 +1,24 @@
+<string>:303: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+02:19.297  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Gastornis_side.png'
+02:19.422  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Gastornis_34.png'
+  ucgen butcesi Gastornis: govde=18000 parca=2184 kilit~6900 -> govde 13916
+  kilit butcesi: govde=13916 diger~3280 kilit=158 x 112 -> p=0.34
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Gastornis.fbx'
+(bpy.data.armatures['Gastornis_arm'], 'POSE')
+export finished in 0.4235 sec.
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit
+EXIT 0

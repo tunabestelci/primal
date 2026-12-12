@@ -1,0 +1,5 @@
+-
+RaisedGrip.Palm=-0.9,-0.25,0.25
+RaisedGrip.Palm=-0.8,-0.5,0.3
+RaisedGrip.Palm=-0.9,-0.25,0.25 CatchGripShape=0.9 CatchWait=0.04,-0.07,0.1
+RaisedGrip.Palm=-0.8,-0.5,0.3 CatchGripShape=0.9 CatchWait=0.04,-0.07,0.1 TossOpenAt=0.7

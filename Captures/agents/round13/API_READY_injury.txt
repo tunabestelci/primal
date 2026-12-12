@@ -1,0 +1,8 @@
+API READY (ai) - PrimalInjury compiled OK. Assets/_Game/Scripts/Runtime/Gameplay/PrimalInjury.cs, namespace Primal.Gameplay.
+Contract fields exactly as DEVAM_SENARYOSU_13.md: Blood01, BleedPerHour, Infection01, LeftEyeLost, RightEyeLost,
+BrokenLegMask (bit0 FL, bit1 FR, bit2 HL, bit3 HR), DeathCause ("", "bleed", "infection", "kill"),
+float CarcassValueFactor(), static event Action<PrimalInjury,int,Vector3> Injured (0 gash, 1 bite, 2 eye, 3 limb; Vector3 = world hit point).
+Extras (read-only for visuals): bool Infected, int WoundCount, int OldWounds, bool Weak, bool Dead.
+Component lives on the PrimalPrey GameObject (GetComponent<PrimalInjury>()); added in PrimalPrey.Start (being wired now).
+For SaleValue: var inj = GetComponent<PrimalInjury>(); value *= inj != null ? inj.CarcassValueFactor() : 1f;  (ai adds this 1-line hook)
+Rig: PrimalCreatureRig.BrokenLegMask (ai sets it from the injury) - quadrupeds hold the broken leg up, bipeds limp.

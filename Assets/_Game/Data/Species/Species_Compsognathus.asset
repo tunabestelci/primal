@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Compsognathus
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Compsognathus
+  Description: Tavuk boyunda cevik dinozor. Kalabalik suruler halinde gezer; sikistirilinca
+    hep birlikte bacaklarini didikler.
+  Tier: 1
+  Value: 8
+  WeightKg: 4
+  Prefab: {fileID: 8046951592757347530, guid: 8468f90a65099c440939e209827bfce5, type: 3}
+  Rarity: 0.9
+  HerdSize: {x: 5, y: 9}
+  Herds: 3
+  ScaleRange: {x: 0.9, y: 1.15}
+  HomeBiomes: 0105
+  HomeRadius: 60
+  DrinkInterval: {x: 180, y: 320}
+  DrinkTime: {x: 6, y: 10}
+  SingleFile: 0
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0
+  MaxHealth: 20
+  HeadMultiplier: 2
+  Hide: 0
+  MaxHitFrac: 0
+  WalkSpeed: 1.1
+  RunSpeed: 9
+  WalkStride: 0.45
+  RunStride: 1.5
+  TurnSpeedRun: 380
+  Temper: 2
+  SightRange: 26
+  SightAngle: 280
+  HearingRange: 15
+  SmellRange: 0
+  AwarenessToFlee: 1
+  Alertness: 1.4
+  FleeTime: {x: 4, y: 7}
+  AttackDamage: 4
+  AttackRange: 0.9
+  AttackCooldown: 1.1
+  AttackWindup: 0.25
+  Knockback: 1.5
+  ChargeSpeedMul: 1
+  ChargeTime: {x: 4, y: 6}
+  AggroRange: 30
+  FleeHealth: 0.6
+  AttackStyle: 1
+  VoicePitch: 2.3
+  Roars: 0
+  TrackKind: 2
+  TrackSize: 1.4

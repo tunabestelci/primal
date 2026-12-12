@@ -1,0 +1,8 @@
+LeftHoldPalm=-1,0,0
+LeftHoldPalm=-0.87,0.5,0
+LeftHoldPalm=-0.5,0.87,0
+LeftHoldPalm=0,1,0
+LeftHoldPalm=0.5,0.87,0
+LeftHoldPalm=-0.87,-0.5,0
+LeftHoldPalm=-0.5,-0.87,0
+LeftHoldPalm=0,-1,0

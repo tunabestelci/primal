@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_CaveBear
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Magara Ayisi
+  Description: Magaranin sahibi. Yaklasani once uyarir; ustune gelirsen arka ayaklarina
+    kalkip pencesiyle ezer.
+  Tier: 3
+  Value: 160
+  WeightKg: 500
+  Prefab: {fileID: 1263293403015452952, guid: 1888753295baefd4a877d22fed4bcf0e, type: 3}
+  Rarity: 0.3
+  HerdSize: {x: 1, y: 1}
+  Herds: 2
+  ScaleRange: {x: 0.92, y: 1.1}
+  HomeBiomes: 0208
+  HomeRadius: 140
+  DrinkInterval: {x: 280, y: 480}
+  DrinkTime: {x: 10, y: 16}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 1
+  PreyWeight: {x: 30, y: 650}
+  HuntInterval: {x: 160, y: 300}
+  Territorial: 0.5
+  MaxHealth: 360
+  HeadMultiplier: 2.2
+  Hide: 3
+  MaxHitFrac: 0.3
+  WalkSpeed: 1.2
+  RunSpeed: 10.5
+  WalkStride: 1.4
+  RunStride: 3.6
+  TurnSpeedRun: 220
+  Temper: 3
+  SightRange: 30
+  SightAngle: 230
+  HearingRange: 26
+  SmellRange: 70
+  AwarenessToFlee: 1.1
+  Alertness: 1
+  FleeTime: {x: 5, y: 8}
+  AttackDamage: 40
+  AttackRange: 2.6
+  AttackCooldown: 1.9
+  AttackWindup: 0.55
+  Knockback: 14
+  ChargeSpeedMul: 0.95
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 22
+  FleeHealth: 0.15
+  AttackStyle: 3
+  VoicePitch: 0.6
+  Roars: 1
+  TrackKind: 1
+  TrackSize: 1.1

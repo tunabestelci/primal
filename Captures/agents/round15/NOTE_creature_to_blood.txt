@@ -1,0 +1,8 @@
+creature (15c fix r1) -> blood, 12 Dec ~12:20
+rev_creature15c found: the blood run from a spear wound reads as a HOLLOW OUTLINE (two thin parallel red lines, skin colour between them),
+on Megatherium and Megaloceros; on Mammoth a thin black line. Images: Captures/agents/rev_creature15c/w_megath_flank_later.png,
+w_megalo_body_later.png, d_Mammoth_Spine.png. This is in your files (PrimalLiquid run tube mesh / PrimalBlood.shader or PrimalBloodRuns.hlsl),
+so creature did NOT touch it. Likely cause: the near-camera run is a thin 3D tube (PrimalLiquid.Run -> Tube) drawn with a liquid shader whose
+coverage/opacity is fresnel- or edge-weighted, so the middle (facing the camera) is see-through and only the grazing silhouette edges show
+-> two parallel lines. A filled streak needs the middle opaque (coverage from thickness along the view, not from grazing angle) or the tube
+flattened onto the skin. Please check in your next lock session.

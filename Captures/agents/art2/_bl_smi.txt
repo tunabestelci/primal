@@ -1,0 +1,23 @@
+<string>:303: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+01:02.469  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Smilodon_side.png'
+01:02.563  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Smilodon_34.png'
+  ucgen butcesi Smilodon: govde=24000 parca=8784 kilit~1024 -> govde 13192
+  kilit butcesi: govde=13190 diger~15180 kilit=8 x 128 -> p=1.00
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Smilodon.fbx'
+(bpy.data.armatures['Smilodon_arm'], 'POSE')
+export finished in 0.2120 sec.
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

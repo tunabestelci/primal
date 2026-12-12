@@ -1,0 +1,6 @@
+-
+LookArmGrowL=0.4
+LookArmGrowL=0.4 LookDownElbow=0,-1,0.6 LookDownBendAdd=30
+LookArmGrowL=0.4 LookDownElbow=0.3,-1,0.4 LookDownBendAdd=30 LookDownElbowK=1
+LookArmGrowL=0 LookDownElbow=0,-1,0.6 LookDownBendAdd=30 LookDownElbowK=1
+LookArmGrowL=0.4 LookDownElbow=-0.4,-1,0.3 LookDownBendAdd=30 LookDownElbowK=1

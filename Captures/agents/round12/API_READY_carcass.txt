@@ -1,0 +1,20 @@
+API READY (carcass agent) - compiled OK.
+
+namespace Primal.Gameplay, class PrimalCarcass (Assets/_Game/Scripts/Runtime/Gameplay/PrimalCarcass.cs)
+
+  public static readonly List<PrimalCarcass> All;                  // static registry (OnEnable/OnDisable)
+  public static PrimalCarcass FindNearestEdible(Vector3 pos, float radius);   // null if none
+  public Vector3 FeedPoint(Vector3 from);   // world point on the body surface facing 'from' (walk/look here)
+  public float Bite(Vector3 at, float kg, Component biter);   // returns kg actually eaten (0 if not edible);
+                                                             // leaves a visible bite wound at 'at'
+  public float RemainingKg { get; }   // WeightKg - eaten
+  public float Rot01 { get; }         // 0 fresh .. 1 skeleton (game-hour based, PrimalEcology time)
+  public bool Edible { get; }         // not sold, RemainingKg > 0.5, not yet bones
+  public Vector3 Center { get; }      // existing
+  public int SaleValue { get; }       // value after bites + rot (altar uses this)
+
+Notes for ai:
+ - Bite() is cheap; call it per chew (e.g. 2-6 kg every ~1 s). Pass the predator as 'biter'.
+ - 'at' should be near the carcass surface (FeedPoint result or a mouth position near it).
+ - Rot01 > ~0.6 = stinking rot; scavengers may still eat it. Edible turns false at bones stage.
+ - Pieces from butchering are PrimalCarcass too (IsChunk == true); they are edible as well.

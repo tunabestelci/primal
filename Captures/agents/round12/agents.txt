@@ -1,0 +1,5 @@
+cam      a34c84ebe45d685c2  (sonnet) spectator cam + time scale
+ai       ae38f3b92c435226c  predator AI, combat focus, age, balance, scavenge AI
+player   ae6fa0c2c6c391c90  spear grip, RMB throw, LMB melee, knife F
+carcass  a9f2e311e312fb3df  butcher order, decay, bites, wounds/scars, entelodon
+bugs     aee8c75131050f221  stuck donkeys, rocks, rhino prints, ice spikes, bear, ragdoll

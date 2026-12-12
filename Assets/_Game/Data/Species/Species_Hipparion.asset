@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Hipparion
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Hipparion
+  Description: Uc parmakli kucuk tarih oncesi at. Cok urkek, cok hizli; surulerle
+    gezer. Kolay ama az kazandirir.
+  Tier: 1
+  Value: 15
+  WeightKg: 120
+  Prefab: {fileID: 3008590111771778938, guid: 65256b3ed79d28145ab33c76df9c7151, type: 3}
+  Rarity: 1
+  HerdSize: {x: 4, y: 7}
+  Herds: 5
+  ScaleRange: {x: 0.9, y: 1.08}
+  HomeBiomes: 0004
+  HomeRadius: 0
+  DrinkInterval: {x: 200, y: 360}
+  DrinkTime: {x: 8, y: 14}
+  SingleFile: 0
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0
+  MaxHealth: 60
+  HeadMultiplier: 2.2
+  Hide: 0
+  MaxHitFrac: 0
+  WalkSpeed: 1.3
+  RunSpeed: 11.5
+  WalkStride: 1
+  RunStride: 3.1
+  TurnSpeedRun: 280
+  Temper: 0
+  SightRange: 36
+  SightAngle: 260
+  HearingRange: 17
+  SmellRange: 0
+  AwarenessToFlee: 1
+  Alertness: 1.2
+  FleeTime: {x: 7, y: 11}
+  AttackDamage: 0
+  AttackRange: 1.6
+  AttackCooldown: 1.6
+  AttackWindup: 0
+  Knockback: 6
+  ChargeSpeedMul: 0.9
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 30
+  FleeHealth: 1
+  AttackStyle: 0
+  VoicePitch: 1.2
+  Roars: 0
+  TrackKind: 0
+  TrackSize: 1.1

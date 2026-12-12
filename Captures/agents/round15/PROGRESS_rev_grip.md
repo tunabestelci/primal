@@ -1,0 +1,5 @@
+- 07:19 rev_grip15 review started; read agent images (ref_vs_idle_play, strips). Waiting for lock to make own play renders in Captures/agents/rev_grip15/.
+- 07:34 session1: idle(yaw+150, 17h), lookdown 15..86, walk diag, toss every frame, charge, release -> rev_grip15/f/
+- 11:17 rev_grip15c (round 15c review 1) started: read scenario, ref, b_grip_* images, PROGRESS_grip. Next: own play renders -> Captures/agents/rev_grip15c/
+- 11:49 lock session 1 (11:45-11:52): idle p0/8/15/25 + yaw200, lookdown 30..86, walk, toss/catch/charge/full/release per frame, reload, quick throw, melee -> rev_grip15c/. 2 spears thrown, 0 console errors. Lock freed, play exited.
+- 11:50 review done: composition OK (cmp_idle_p8), lookdown RH only >=65deg OK, toss/catch/throw/quick/melee work, charge pulls far back. FAIL on main goal: idle hand pose (zoom_hand_ref_vs_idle.png: palm hollow, flap thumb, fingers beside shaft not over it, no knuckle row). Also big open palm at catch, L hand splayed at toss start, huge binding at full draw, p75 bracer artifact. issues_sheet.png

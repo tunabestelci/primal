@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 26ac337c64ad04b46873efe2c8283dd6, type: 3}
+  m_Name: PrimalHandsKit
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PrimalHandsKit
+  HandL: {fileID: 919132149155446097, guid: 446431cf4180fde4d9af01c984836985, type: 3}
+  HandR: {fileID: 919132149155446097, guid: 696268ef51e90054fbbd45f3e350dd6d, type: 3}
+  HandMaterial: {fileID: 2100000, guid: d5d00ecbf3e714343a9f15b44271c798, type: 2}
+  SpearMaterial: {fileID: 2100000, guid: 436e151b372aeec4fbcdd72594541f87, type: 2}
+  ViewmodelFov: 64
+  ShaftRadius: 0.024
+  GripOffset: 0.12
+  KnifeModel: {fileID: 919132149155446097, guid: 24ed35b7e6f8e1a4e8e58033d8ef5d37, type: 3}

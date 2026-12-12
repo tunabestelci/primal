@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Velociraptor
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Velociraptor
+  Description: Tuylu, orak pencesiyle sicrar. Uclu dortlu gruplar halinde kusatir;
+    cok hizli ama kirilgan.
+  Tier: 2
+  Value: 28
+  WeightKg: 20
+  Prefab: {fileID: 5763128091657453592, guid: 78a57e44fb5c7fb4bbb8c4008af875f9, type: 3}
+  Rarity: 0.5
+  HerdSize: {x: 3, y: 4}
+  Herds: 2
+  ScaleRange: {x: 0.92, y: 1.08}
+  HomeBiomes: 0401
+  HomeRadius: 170
+  DrinkInterval: {x: 220, y: 380}
+  DrinkTime: {x: 6, y: 10}
+  SingleFile: 0
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 1
+  PreyWeight: {x: 2, y: 200}
+  HuntInterval: {x: 60, y: 130}
+  Territorial: 0.2
+  MaxHealth: 105
+  HeadMultiplier: 2.5
+  Hide: 0
+  MaxHitFrac: 0
+  WalkSpeed: 1.6
+  RunSpeed: 14.5
+  WalkStride: 0.8
+  RunStride: 2.6
+  TurnSpeedRun: 380
+  Temper: 3
+  SightRange: 40
+  SightAngle: 260
+  HearingRange: 28
+  SmellRange: 55
+  AwarenessToFlee: 1
+  Alertness: 1.3
+  FleeTime: {x: 4, y: 7}
+  AttackDamage: 12
+  AttackRange: 1.5
+  AttackCooldown: 1.2
+  AttackWindup: 0.3
+  Knockback: 4
+  ChargeSpeedMul: 1.05
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 28
+  FleeHealth: 0.3
+  AttackStyle: 1
+  VoicePitch: 1.6
+  Roars: 1
+  TrackKind: 2
+  TrackSize: 1.4

@@ -1,0 +1,8 @@
+<string>:425: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+Malloc returns null: len=268435456 in Cycles Alloc, total 3302049420
+Error   : Microsoft C++ Exception
+Address : 0x00007FFE634C5369
+Module  : KERNELBASE.dll
+Thread  : 0000b2f0
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+Writing: C:\Users\User\AppData\Local\Temp\blender.crash.txt

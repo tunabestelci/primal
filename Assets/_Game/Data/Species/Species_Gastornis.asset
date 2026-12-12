@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Gastornis
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Gastornis
+  Description: Iki metrelik ucamayan dev kus. Bolgesine gireni gorur gormez kovalar;
+    gagasi kemik kirar.
+  Tier: 3
+  Value: 90
+  WeightKg: 350
+  Prefab: {fileID: 737486233429519707, guid: f3770c2490d904647a10a39ee2a81af8, type: 3}
+  Rarity: 0.35
+  HerdSize: {x: 1, y: 2}
+  Herds: 3
+  ScaleRange: {x: 0.92, y: 1.08}
+  HomeBiomes: 0105
+  HomeRadius: 130
+  DrinkInterval: {x: 240, y: 420}
+  DrinkTime: {x: 8, y: 12}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 1
+  PreyWeight: {x: 2, y: 130}
+  HuntInterval: {x: 100, y: 200}
+  Territorial: 0.3
+  MaxHealth: 150
+  HeadMultiplier: 2.2
+  Hide: 0
+  MaxHitFrac: 0
+  WalkSpeed: 1.4
+  RunSpeed: 11.5
+  WalkStride: 1.2
+  RunStride: 3.6
+  TurnSpeedRun: 300
+  Temper: 3
+  SightRange: 40
+  SightAngle: 260
+  HearingRange: 22
+  SmellRange: 45
+  AwarenessToFlee: 1
+  Alertness: 1.1
+  FleeTime: {x: 5, y: 8}
+  AttackDamage: 25
+  AttackRange: 2.2
+  AttackCooldown: 1.6
+  AttackWindup: 0.35
+  Knockback: 9
+  ChargeSpeedMul: 0.85
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 26
+  FleeHealth: 0.2
+  AttackStyle: 1
+  VoicePitch: 1.5
+  Roars: 1
+  TrackKind: 2
+  TrackSize: 1.5

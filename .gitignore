@@ -1,0 +1,22 @@
+# Unity'nin kendiliginden yeniden urettigi klasorler
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/.vs/
+*.csproj
+*.sln
+*.slnx
+*.user
+*.pidb
+*.booproj
+# Test goruntuleri ve ajan yedekleri (5+ GB): yalniz notlar ve araclar tutulur
+/Captures/**
+!/Captures/**/
+!/Captures/**/*.md
+!/Captures/**/*.txt
+!/Captures/**/*.py
+!/Captures/agents/round15/final/*.png

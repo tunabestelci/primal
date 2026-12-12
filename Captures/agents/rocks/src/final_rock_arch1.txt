@@ -1,0 +1,19 @@
+<string>:451: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Arch_1 stone[sandstone] 4096px texel=6.4mm cv=0.06 uvfill=0.58 bake 36s paint+nrm 50s
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Arch_1.fbx'
+export finished in 0.0087 sec.
+Arch_1 tris=2256
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

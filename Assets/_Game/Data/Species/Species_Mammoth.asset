@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Mammoth
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Yunlu Mamut
+  Description: "Alt\u0131 ton et ve kurk. Suru yavrusunu korur: fil disleriyle savurur,
+    ezer. Kasapliksiz tasinamaz."
+  Tier: 4
+  Value: 220
+  WeightKg: 6000
+  Prefab: {fileID: 7987017365431924965, guid: d2c447283d059c9439091d6858cc811d, type: 3}
+  Rarity: 0.25
+  HerdSize: {x: 2, y: 4}
+  Herds: 3
+  ScaleRange: {x: 0.9, y: 1.05}
+  HomeBiomes: 08
+  HomeRadius: 0
+  DrinkInterval: {x: 260, y: 460}
+  DrinkTime: {x: 14, y: 22}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0.2
+  MaxHealth: 560
+  HeadMultiplier: 2
+  Hide: 5
+  MaxHitFrac: 0.25
+  WalkSpeed: 1.5
+  RunSpeed: 6.5
+  WalkStride: 2.6
+  RunStride: 5
+  TurnSpeedRun: 110
+  Temper: 2
+  SightRange: 30
+  SightAngle: 240
+  HearingRange: 28
+  SmellRange: 45
+  AwarenessToFlee: 1.3
+  Alertness: 0.9
+  FleeTime: {x: 6, y: 9}
+  AttackDamage: 50
+  AttackRange: 4.6
+  AttackCooldown: 2.4
+  AttackWindup: 0.6
+  Knockback: 16
+  ChargeSpeedMul: 1
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 22
+  FleeHealth: 0.1
+  AttackStyle: 0
+  VoicePitch: 0.45
+  Roars: 1
+  TrackKind: 3
+  TrackSize: 0.8

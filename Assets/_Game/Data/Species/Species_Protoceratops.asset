@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Protoceratops
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Protoceratops
+  Description: 'Gagali, yakali kucuk seratops. Yavas ve inatci: rahatsiz edilince
+    kafa atar.'
+  Tier: 1
+  Value: 20
+  WeightKg: 150
+  Prefab: {fileID: 8556202078083384166, guid: 390160323119bbd42a3a0a65c75456ad, type: 3}
+  Rarity: 0.8
+  HerdSize: {x: 2, y: 4}
+  Herds: 4
+  ScaleRange: {x: 0.9, y: 1.1}
+  HomeBiomes: 0400
+  HomeRadius: 0
+  DrinkInterval: {x: 220, y: 400}
+  DrinkTime: {x: 8, y: 14}
+  SingleFile: 0
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0.15
+  MaxHealth: 85
+  HeadMultiplier: 1.8
+  Hide: 1
+  MaxHitFrac: 0
+  WalkSpeed: 1
+  RunSpeed: 6.5
+  WalkStride: 0.8
+  RunStride: 2
+  TurnSpeedRun: 220
+  Temper: 2
+  SightRange: 26
+  SightAngle: 240
+  HearingRange: 15
+  SmellRange: 0
+  AwarenessToFlee: 1.2
+  Alertness: 1
+  FleeTime: {x: 5, y: 8}
+  AttackDamage: 12
+  AttackRange: 1.5
+  AttackCooldown: 1.7
+  AttackWindup: 0.32
+  Knockback: 6
+  ChargeSpeedMul: 1
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 30
+  FleeHealth: 0.3
+  AttackStyle: 0
+  VoicePitch: 1.4
+  Roars: 0
+  TrackKind: 3
+  TrackSize: 1.1

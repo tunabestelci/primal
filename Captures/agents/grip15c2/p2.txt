@@ -1,0 +1,12 @@
+LeftHoldPalm=-0.5,0.87,0 LeftHoldMcp=25 LeftHoldWrapMid=40 LeftHoldWrapTip=50
+LeftHoldPalm=-0.5,0.87,0 LeftHoldMcp=0 LeftHoldWrapMid=10 LeftHoldWrapTip=15
+LeftHoldPalm=-0.5,0.87,0 LeftHoldMcp=10 LeftHoldWrapMid=22 LeftHoldWrapTip=28
+LeftHoldPalm=-0.3,0.95,0 LeftHoldMcp=25 LeftHoldWrapMid=40 LeftHoldWrapTip=50
+LeftHoldPalm=-0.3,0.95,0 LeftHoldMcp=0 LeftHoldWrapMid=10 LeftHoldWrapTip=15
+LeftHoldPalm=-0.3,0.95,0 LeftHoldMcp=10 LeftHoldWrapMid=22 LeftHoldWrapTip=28
+LeftHoldPalm=-0.65,0.75,0 LeftHoldMcp=25 LeftHoldWrapMid=40 LeftHoldWrapTip=50
+LeftHoldPalm=-0.65,0.75,0 LeftHoldMcp=0 LeftHoldWrapMid=10 LeftHoldWrapTip=15
+LeftHoldPalm=-0.65,0.75,0 LeftHoldMcp=10 LeftHoldWrapMid=22 LeftHoldWrapTip=28
+LeftHoldPalm=-0.5,0.87,0 LeftHoldMcp=0 LeftHoldWrapMid=10 LeftHoldWrapTip=15 ThumbScale=1.4 LeftHoldThumbBend=-20
+LeftHoldPalm=-0.5,0.87,0 LeftHoldMcp=0 LeftHoldWrapMid=10 LeftHoldWrapTip=15 LeftHoldGripBack=0.016 LeftHoldPalmHalf=0.019
+LeftHoldPalm=-0.5,0.87,0 LeftHoldMcp=0 LeftHoldWrapMid=10 LeftHoldWrapTip=15 LeftHoldGripDiag=0.55

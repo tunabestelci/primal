@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Ankylosaurus
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Ankylosaurus
+  Description: Yuruyen kale. Sirtindaki kemik zirh ustten gelen mizragi sektirir;
+    alttan, yandan bacaklara vur. Kuyruk topuzu kemik kirar.
+  Tier: 4
+  Value: 280
+  WeightKg: 6000
+  Prefab: {fileID: 1019991724642557623, guid: 512eef47b86cb1244ad2d31064bb3932, type: 3}
+  Rarity: 0.2
+  HerdSize: {x: 1, y: 2}
+  Herds: 2
+  ScaleRange: {x: 0.92, y: 1.05}
+  HomeBiomes: 04
+  HomeRadius: 0
+  DrinkInterval: {x: 280, y: 480}
+  DrinkTime: {x: 12, y: 20}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0.15
+  MaxHealth: 380
+  HeadMultiplier: 2
+  Hide: 5
+  MaxHitFrac: 0.3
+  WalkSpeed: 1
+  RunSpeed: 4.2
+  WalkStride: 2
+  RunStride: 3.4
+  TurnSpeedRun: 90
+  Temper: 2
+  SightRange: 22
+  SightAngle: 220
+  HearingRange: 22
+  SmellRange: 0
+  AwarenessToFlee: 1.5
+  Alertness: 0.8
+  FleeTime: {x: 5, y: 8}
+  AttackDamage: 50
+  AttackRange: 6.2
+  AttackCooldown: 2.6
+  AttackWindup: 0.55
+  Knockback: 22
+  ChargeSpeedMul: 0.7
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 16
+  FleeHealth: 0
+  AttackStyle: 2
+  VoicePitch: 0.5
+  Roars: 1
+  TrackKind: 3
+  TrackSize: 0.8

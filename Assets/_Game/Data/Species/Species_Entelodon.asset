@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Entelodon
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Entelodon
+  Description: '"Cehennem domuzu". Yaklasani kovalar ve dev cenesiyle isirir. Tek
+    basina avlanmasi risklidir.'
+  Tier: 2
+  Value: 55
+  WeightKg: 400
+  Prefab: {fileID: 1866428324495592038, guid: 80a236139bdeb5f4e8f5824bf4f2c1f6, type: 3}
+  Rarity: 0.5
+  HerdSize: {x: 1, y: 2}
+  Herds: 3
+  ScaleRange: {x: 0.92, y: 1.08}
+  HomeBiomes: 0501
+  HomeRadius: 110
+  DrinkInterval: {x: 220, y: 380}
+  DrinkTime: {x: 10, y: 16}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 1
+  PreyWeight: {x: 2, y: 160}
+  HuntInterval: {x: 150, y: 300}
+  Territorial: 0.45
+  MaxHealth: 170
+  HeadMultiplier: 2
+  Hide: 1
+  MaxHitFrac: 0
+  WalkSpeed: 1.2
+  RunSpeed: 9
+  WalkStride: 1.1
+  RunStride: 3
+  TurnSpeedRun: 240
+  Temper: 2
+  SightRange: 24
+  SightAngle: 220
+  HearingRange: 20
+  SmellRange: 60
+  AwarenessToFlee: 1
+  Alertness: 1
+  FleeTime: {x: 5, y: 8}
+  AttackDamage: 22
+  AttackRange: 2
+  AttackCooldown: 1.6
+  AttackWindup: 0.35
+  Knockback: 8
+  ChargeSpeedMul: 1.1
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 20
+  FleeHealth: 0.15
+  AttackStyle: 1
+  VoicePitch: 0.8
+  Roars: 1
+  TrackKind: 0
+  TrackSize: 1.1

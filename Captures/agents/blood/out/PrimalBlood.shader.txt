@@ -1,0 +1,157 @@
+// Kan (round 14): tek parca akiskan gibi gorunen parlak koyu kirmizi sivi.
+// _Mode 0: PrimalLiquid mesh'i (fiskirma, damla, iplik, deri ustu akinti). vertex rengi r = incelik (ince yer biraz acik)
+// _Mode 1: yer golu. Damlalar (_Pool: x, y, yaricap) yumusak birlesimle tek kenarda kaynasir; kenar kalin ve yuvarlak.
+// _Mode 2: damla billboard (yalniz su serpintisi; ParticleSystem).
+Shader "Primal/Blood"
+{
+    Properties
+    {
+        _Color ("Kalin kan", Color) = (0.50, 0.012, 0.016, 1)
+        _Thin ("Ince kan", Color) = (0.74, 0.035, 0.03, 1)
+        _Dry ("Kuru kan", Color) = (0.26, 0.028, 0.022, 1)
+        _Gloss ("Parlaklik", Range(0, 1)) = 0.85
+        _Mode ("Mode (0 mesh, 1 pool, 2 droplet)", Float) = 0
+        _Params ("Solma, Kuruma, Tohum, Damla sayisi", Vector) = (1, 0, 0, 0)
+        [Enum(Off,0,On,1)] _ZWrite ("ZWrite", Float) = 1
+        _OffsetF ("Offset Factor", Float) = 0
+        _OffsetU ("Offset Units", Float) = 0
+    }
+    SubShader
+    {
+        Tags { "RenderType"="Transparent" "Queue"="Transparent-20" "RenderPipeline"="UniversalPipeline" "IgnoreProjector"="True" }
+        Pass
+        {
+            Tags { "LightMode"="UniversalForward" }
+            Blend SrcAlpha OneMinusSrcAlpha
+            ZWrite [_ZWrite]
+            Cull Off
+            Offset [_OffsetF], [_OffsetU]
+            HLSLPROGRAM
+            #pragma vertex vert
+            #pragma fragment frag
+            #pragma target 3.5
+            #pragma multi_compile _ _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE _MAIN_LIGHT_SHADOWS_SCREEN
+            #pragma multi_compile_fog
+            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+            #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
+
+            CBUFFER_START(UnityPerMaterial)
+            half4 _Color; half4 _Thin; half4 _Dry; half _Gloss; half _Mode; float4 _Params; half _ZWrite; half _OffsetF; half _OffsetU;
+            CBUFFER_END
+            #define MAX_BLOB 14
+            float4 _Pool[MAX_BLOB];     // xy yerel (m), z yaricap (m)
+            float4 _Rip[3];             // xy merkez, z carpma ani, w siddet (halka dalga)
+            float _PrimalNow;
+
+            struct A { float4 pos : POSITION; float3 n : NORMAL; half4 col : COLOR; float2 uv : TEXCOORD0; };
+            struct V { float4 cs : SV_POSITION; float3 ws : TEXCOORD0; float3 n : TEXCOORD1; half4 col : COLOR; float2 uv : TEXCOORD2; half fog : TEXCOORD3; };
+
+            V vert(A i)
+            {
+                V o;
+                o.ws = TransformObjectToWorld(i.pos.xyz);
+                o.cs = TransformWorldToHClip(o.ws);
+                o.n = TransformObjectToWorldNormal(i.n);
+                o.col = i.col; o.uv = i.uv;
+                o.fog = ComputeFogFactor(o.cs.z);
+                return o;
+            }
+
+            float h21(float2 p) { p = frac(p * float2(123.34, 456.21)); p += dot(p, p + 45.32); return frac(p.x * p.y); }
+            float vn(float2 p)
+            {
+                float2 i = floor(p), f = frac(p); f = f * f * (3.0 - 2.0 * f);
+                return lerp(lerp(h21(i), h21(i + float2(1, 0)), f.x), lerp(h21(i + float2(0, 1)), h21(i + 1.0), f.x), f.y);
+            }
+
+            // Golun isaretli uzakligi (m, ici eksi): damlalar yumusak birlesir
+            float PoolD(float2 p, float seed, int cnt)
+            {
+                float d = 1e3;
+                [loop] for (int k = 0; k < MAX_BLOB; k++)
+                {
+                    if (k >= cnt) break;
+                    float4 b = _Pool[k];
+                    if (b.z <= 0.0005) continue;
+                    float2 q = p - b.xy;
+                    float2 nq = q / b.z * 1.15 + float2(seed + k * 7.3, seed * 1.7 + k * 3.1);
+                    float2 w = float2(vn(nq), vn(nq + 40.0)) - 0.5;
+                    float e = length(q + w * b.z * 0.62) - b.z;
+                    float h = 0.010 + 0.35 * b.z;
+                    float m = max(h - abs(d - e), 0.0) / h;
+                    d = min(d, e) - m * m * m * h * 0.16667;
+                }
+                return d;
+            }
+
+            half4 frag(V i) : SV_Target
+            {
+                half a = 1.0h;
+                half dry = 0.0h, thin = saturate(i.col.r);
+                float3 n = normalize(i.n);
+                float3 v = normalize(GetWorldSpaceViewDir(i.ws));
+                half3 base;
+                if (_Mode > 1.5)
+                {
+                    // su damlasi: dairesel kesim + sahte kure normali
+                    float2 p = i.uv * 2.0 - 1.0;
+                    float r2 = dot(p, p);
+                    clip(1.0 - r2);
+                    n = normalize(p.x * UNITY_MATRIX_V[0].xyz + p.y * UNITY_MATRIX_V[1].xyz + sqrt(saturate(1.0 - r2)) * v);
+                    a = i.col.a * (half)saturate((1.0 - r2) * 6.0);
+                    base = _Color.rgb * i.col.rgb;
+                }
+                else if (_Mode > 0.5)
+                {
+                    float2 p = i.uv;
+                    float seed = _Params.z; int cnt = (int)_Params.w;
+                    dry = (half)_Params.y;
+                    float d = PoolD(p, seed, cnt);
+                    float px = max(length(fwidth(p)) * 0.7, 1e-5);
+                    a = (half)saturate(0.5 - d / px);
+                    clip(a - 0.01h);
+                    // kalinlik: kenarda yuvarlak dudak (yuzey gerilimi), icte duz
+                    float e = max(0.0025, px * 0.75);
+                    float2 gd = float2(PoolD(p + float2(e, 0), seed, cnt) - d, PoolD(p + float2(0, e), seed, cnt) - d) / e;
+                    float rim = exp(min(d, 0.0) / 0.013);             // 1 kenar, 0 ic
+                    float2 g = gd * rim * lerp(0.95, 0.35, dry);
+                    for (int k = 0; k < 3; k++)
+                    {
+                        float age = _PrimalNow - _Rip[k].z;
+                        float2 q = p - _Rip[k].xy; float l = max(length(q), 1e-4);
+                        float fr0 = age * 0.34;
+                        float w = sin((l - fr0) * 150.0) * exp(-abs(l - fr0) * 34.0) * exp(-max(age, 0.0) * 3.4) * saturate(age * 18.0) * step(age, 1.6);
+                        g += q / l * (w * _Rip[k].w * (1.0 - dry));
+                    }
+                    g += (float2(vn(p * 9.0 + seed), vn(p * 9.0 + seed + 31.0)) - 0.5) * 0.05;
+                    n = normalize(n + float3(g.x, 0, g.y));
+                    thin = (half)saturate(rim * 1.15 - 0.15) * 0.8h;
+                    base = lerp(_Color.rgb, _Thin.rgb, thin);
+                    base = lerp(base, _Dry.rgb * lerp(0.8h, 1.15h, thin), dry);
+                }
+                else
+                {
+                    base = lerp(_Color.rgb, _Thin.rgb, thin);
+                }
+                Light L = GetMainLight(TransformWorldToShadowCoord(i.ws));
+                half sh = (half)L.shadowAttenuation;
+                half nl = (half)saturate(dot(n, L.direction) * 0.65 + 0.35);
+                half3 lit = SampleSH(n) * 0.9h + L.color * nl * lerp(0.25h, 1.0h, sh);
+                // renkli ortam isigi (cimen yesili, gok mavisi) kirmiziyi kahveye / mora cevirmesin: yalniz parlakligi kullan
+                half lum = min(dot(lit, half3(0.3, 0.55, 0.15)), 1.25h);
+                half3 col = base * lerp(lum.xxx, lit, _Mode > 1.5 ? 1.0h : 0.12h);
+                float3 h = normalize(L.direction + v);
+                half gl = _Gloss * (1.0h - dry * 0.88h);
+                half nh = (half)saturate(dot(n, h));
+                half spec = (half)(pow(nh, 26.0h) * 0.14h + pow(nh, 190.0h) * 0.8h) * gl * sh;
+                half fr = (half)pow(1.0 - saturate(dot(n, v)), 4.0);
+                half3 env = SampleSH(reflect(-v, n));
+                half el = dot(env, half3(0.3, 0.55, 0.15));
+                col += L.color * spec * half3(1.0, 0.93, 0.9) + lerp(el.xxx, env, 0.35h) * (0.02h + 0.2h * fr) * gl * half3(1.0, 0.8, 0.78);
+                col = MixFog(col, i.fog);
+                return half4(col, a);
+            }
+            ENDHLSL
+        }
+    }
+}

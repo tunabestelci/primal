@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_TRex
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Tyrannosaurus
+  Description: Adanin efendisi. Kukrer, kovalar, tek isirikta yere serer. Ekip, plan
+    ve cok mizrak ister.
+  Tier: 5
+  Value: 600
+  WeightKg: 8000
+  Prefab: {fileID: 1340135145495228408, guid: f0a3389457f55644baedf0e4c1b2e733, type: 3}
+  Rarity: 0.08
+  HerdSize: {x: 1, y: 1}
+  Herds: 1
+  ScaleRange: {x: 0.95, y: 1.05}
+  HomeBiomes: 0104
+  HomeRadius: 240
+  DrinkInterval: {x: 300, y: 520}
+  DrinkTime: {x: 10, y: 16}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 1
+  PreyWeight: {x: 100, y: 9000}
+  HuntInterval: {x: 120, y: 240}
+  Territorial: 0.6
+  MaxHealth: 640
+  HeadMultiplier: 2.2
+  Hide: 6
+  MaxHitFrac: 0.22
+  WalkSpeed: 1.8
+  RunSpeed: 10
+  WalkStride: 3
+  RunStride: 6.5
+  TurnSpeedRun: 140
+  Temper: 3
+  SightRange: 60
+  SightAngle: 230
+  HearingRange: 35
+  SmellRange: 70
+  AwarenessToFlee: 1
+  Alertness: 1.1
+  FleeTime: {x: 6, y: 9}
+  AttackDamage: 85
+  AttackRange: 6
+  AttackCooldown: 2.8
+  AttackWindup: 0.75
+  Knockback: 20
+  ChargeSpeedMul: 0.8
+  ChargeTime: {x: 8, y: 14}
+  AggroRange: 55
+  FleeHealth: 0.1
+  AttackStyle: 1
+  VoicePitch: 0.35
+  Roars: 1
+  TrackKind: 2
+  TrackSize: 0.85

@@ -1,0 +1,280 @@
+<string>:303: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+02:06.625  render           | Saved: 'D:\unity oyun\primal\Captures\blender\DireWolf_side.png'
+02:06.766  render           | Saved: 'D:\unity oyun\primal\Captures\blender\DireWolf_34.png'
+03:55.641  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Ankylosaurus_side.png'
+03:55.750  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Ankylosaurus_34.png'
+04:43.937  render           | Saved: 'D:\unity oyun\primal\Captures\blender\TRex_side.png'
+04:44.047  render           | Saved: 'D:\unity oyun\primal\Captures\blender\TRex_34.png'
+05:35.875  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Stegosaurus_side.png'
+05:35.969  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Stegosaurus_34.png'
+06:17.984  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Megaloceros_side.png'
+06:18.125  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Megaloceros_34.png'
+08:11.453  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Triceratops_side.png'
+08:11.547  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Triceratops_34.png'
+  ucgen butcesi DireWolf: govde=18000 parca=9072 kilit~0 -> govde 13928
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Warning: Bone Heat Weighting: failed to find solution for one or more bones
+  agirliksiz nokta duzeltildi: 6966
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/DireWolf.fbx'
+(bpy.data.armatures['DireWolf_arm'], 'POSE')
+export finished in 3.0603 sec.
+  ucgen butcesi Ankylosaurus: govde=34000 parca=9944 kilit~0 -> govde 13056
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Ankylosaurus.fbx'
+(bpy.data.armatures['Ankylosaurus_arm'], 'POSE')
+export finished in 2.3521 sec.
+  ucgen butcesi TRex: govde=30000 parca=3864 kilit~6144 -> govde 12992
+  kilit butcesi: govde=12992 diger~5368 kilit=48 x 128 -> p=0.98
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/TRex.fbx'
+(bpy.data.armatures['TRex_arm'], 'POSE')
+export finished in 0.0720 sec.
+  ucgen butcesi Stegosaurus: govde=28000 parca=12048 kilit~0 -> govde 10952
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Stegosaurus.fbx'
+(bpy.data.armatures['Stegosaurus_arm'], 'POSE')
+export finished in 0.0866 sec.
+  ucgen butcesi Megaloceros: govde=24000 parca=13656 kilit~6900 -> govde 9000
+  kilit butcesi: govde=9000 diger~24128 kilit=62 x 128 -> p=0.76
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Megaloceros.fbx'
+(bpy.data.armatures['Megaloceros_arm'], 'POSE')
+export finished in 0.1201 sec.
+  ucgen butcesi Hipparion: govde=16000 parca=3648 kilit~6900 -> govde 12452
+  kilit butcesi: govde=12452 diger~5040 kilit=202 x 96 -> p=0.31
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Hipparion.fbx'
+(bpy.data.armatures['Hipparion_arm'], 'POSE')
+export finished in 0.0672 sec.
+  ucgen butcesi Triceratops: govde=28000 parca=6408 kilit~0 -> govde 16592
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Triceratops.fbx'
+(bpy.data.armatures['Triceratops_arm'], 'POSE')
+export finished in 0.0908 sec.
+  ucgen butcesi Entelodon: govde=20000 parca=4496 kilit~6900 -> govde 11604
+  kilit butcesi: govde=11604 diger~5952 kilit=126 x 128 -> p=0.37
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+08:54.328  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Entelodon_side.png'
+08:54.437  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Entelodon_34.png'
+09:46.734  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Smilodon_side.png'
+09:46.812  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Smilodon_34.png'
+10:52.844  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Protoceratops_side.png'
+10:52.937  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Protoceratops_34.png'
+12:00.078  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Parasaurolophus_side.png'
+12:00.312  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Parasaurolophus_34.png'
+13:00.469  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Glyptodon_side.png'
+13:00.656  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Glyptodon_34.png'
+14:46.781  render           | Saved: 'D:\unity oyun\primal\Captures\blender\CaveBear_side.png'
+14:47.016  render           | Saved: 'D:\unity oyun\primal\Captures\blender\CaveBear_34.png'
+16:41.594  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Megatherium_side.png'
+16:41.984  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Megatherium_34.png'
+17:43.344  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Velociraptor_side.png'
+17:43.469  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Velociraptor_34.png'
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Entelodon.fbx'
+(bpy.data.armatures['Entelodon_arm'], 'POSE')
+export finished in 0.0983 sec.
+  ucgen butcesi Smilodon: govde=24000 parca=8784 kilit~1024 -> govde 13192
+  kilit butcesi: govde=13190 diger~15180 kilit=8 x 128 -> p=1.00
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Smilodon.fbx'
+(bpy.data.armatures['Smilodon_arm'], 'POSE')
+export finished in 0.8335 sec.
+  ucgen butcesi Protoceratops: govde=16000 parca=4380 kilit~0 -> govde 18620
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Protoceratops.fbx'
+(bpy.data.armatures['Protoceratops_arm'], 'POSE')
+export finished in 0.0522 sec.
+  ucgen butcesi Parasaurolophus: govde=26000 parca=4048 kilit~0 -> govde 18952
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Parasaurolophus.fbx'
+(bpy.data.armatures['Parasaurolophus_arm'], 'POSE')
+export finished in 0.0630 sec.
+  ucgen butcesi Glyptodon: govde=22000 parca=5968 kilit~0 -> govde 17032
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Glyptodon.fbx'
+(bpy.data.armatures['Glyptodon_arm'], 'POSE')
+export finished in 2.8070 sec.
+  ucgen butcesi CaveBear: govde=19000 parca=10768 kilit~0 -> govde 12232
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Warning: Bone Heat Weighting: failed to find solution for one or more bones
+  agirliksiz nokta duzeltildi: 6118
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/CaveBear.fbx'
+(bpy.data.armatures['CaveBear_arm'], 'POSE')
+export finished in 4.6640 sec.
+  ucgen butcesi Megatherium: govde=17000 parca=3516 kilit~0 -> govde 19484
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Megatherium.fbx'
+(bpy.data.armatures['Megatherium_arm'], 'POSE')
+export finished in 0.7529 sec.
+  ucgen butcesi Velociraptor: govde=16000 parca=3984 kilit~6900 -> govde 12116
+  kilit butcesi: govde=12116 diger~5396 kilit=64 x 128 -> p=0.73
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Velociraptor.fbx'
+(bpy.data.armatures['Velociraptor_arm'], 'POSE')
+export finished in 0.6122 sec.
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

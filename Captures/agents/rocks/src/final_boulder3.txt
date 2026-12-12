@@ -1,0 +1,19 @@
+<string>:451: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Boulder_3 stone[granite] 4096px texel=1.2mm cv=0.06 uvfill=0.58 bake 44s paint+nrm 60s
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Boulder_3.fbx'
+export finished in 0.0438 sec.
+Boulder_3 tris=5120
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

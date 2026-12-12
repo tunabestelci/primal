@@ -1,0 +1,1 @@
+CutFlow + CutRelease are in PrimalFx.cs (stubs, exact contract signatures). Compiled offline OK; Unity picks them up at the next refresh. Real effect follows behind the same signatures. Call CutFlow every frame while cutting (a-b may grow/move), CutRelease once.

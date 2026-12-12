@@ -1,0 +1,47 @@
+<string>:451: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+01:55.797  render           | Saved: 'D:\unity oyun\primal\Captures\blender\TradeAltar_front.png'
+01:55.937  render           | Saved: 'D:\unity oyun\primal\Captures\blender\TradeAltar_top.png'
+01:56.047  render           | Saved: 'D:\unity oyun\primal\Captures\blender\TradeAltar_close.png'
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AltarStone stone[altar] 4096px texel=7.6mm cv=0.06 uvfill=0.24 bake 28s paint+nrm 37s
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+AltarFloor stone[altar] 2048px texel=4.0mm cv=0.00 uvfill=0.78 bake 10s paint+nrm 12s
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+OfferingFloor stone[altar] 2048px texel=4.9mm cv=0.00 uvfill=0.78 bake 9s paint+nrm 12s
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Actors/TradeAltar.fbx'
+export finished in 0.1598 sec.
+TradeAltar v3 tris=87529
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

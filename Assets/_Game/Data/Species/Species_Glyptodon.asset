@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Glyptodon
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Glyptodon
+  Description: 'Kaplumbaga kabuklu dev armadillo. Kabuga mizrak islemez: basini ya
+    da bacaklarini hedefle. Topuzlu kuyrugundan uzak dur.'
+  Tier: 2
+  Value: 80
+  WeightKg: 1500
+  Prefab: {fileID: 8144067228533550715, guid: 49ae77eabe7bd8248adbbe041c921e00, type: 3}
+  Rarity: 0.45
+  HerdSize: {x: 1, y: 2}
+  Herds: 3
+  ScaleRange: {x: 0.92, y: 1.08}
+  HomeBiomes: 0600
+  HomeRadius: 0
+  DrinkInterval: {x: 260, y: 460}
+  DrinkTime: {x: 12, y: 20}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0.1
+  MaxHealth: 200
+  HeadMultiplier: 2.6
+  Hide: 2
+  MaxHitFrac: 0
+  WalkSpeed: 0.8
+  RunSpeed: 3.5
+  WalkStride: 0.9
+  RunStride: 1.6
+  TurnSpeedRun: 120
+  Temper: 2
+  SightRange: 18
+  SightAngle: 200
+  HearingRange: 16
+  SmellRange: 0
+  AwarenessToFlee: 1.5
+  Alertness: 0.8
+  FleeTime: {x: 4, y: 6}
+  AttackDamage: 28
+  AttackRange: 3.2
+  AttackCooldown: 2.4
+  AttackWindup: 0.45
+  Knockback: 11
+  ChargeSpeedMul: 0.6
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 14
+  FleeHealth: 0
+  AttackStyle: 2
+  VoicePitch: 0.6
+  Roars: 0
+  TrackKind: 3
+  TrackSize: 0.8

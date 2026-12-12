@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Smilodon
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Smilodon
+  Description: 'Kilic disli kedi. Avlanan sizsiniz: sessizce yaklasir, atilir ve
+    isirir. Kafasina tek iyi atis yeter.'
+  Tier: 3
+  Value: 120
+  WeightKg: 300
+  Prefab: {fileID: 3139631158478554479, guid: 10103a30c07632a4e86b454aee215943, type: 3}
+  Rarity: 0.3
+  HerdSize: {x: 1, y: 1}
+  Herds: 3
+  ScaleRange: {x: 0.92, y: 1.08}
+  HomeBiomes: 050200
+  HomeRadius: 170
+  DrinkInterval: {x: 260, y: 440}
+  DrinkTime: {x: 8, y: 12}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 1
+  PreyWeight: {x: 40, y: 900}
+  HuntInterval: {x: 90, y: 180}
+  Territorial: 0.4
+  MaxHealth: 140
+  HeadMultiplier: 2.8
+  Hide: 0
+  MaxHitFrac: 0
+  WalkSpeed: 1.3
+  RunSpeed: 13.5
+  WalkStride: 1.2
+  RunStride: 3.8
+  TurnSpeedRun: 320
+  Temper: 3
+  SightRange: 45
+  SightAngle: 240
+  HearingRange: 26
+  SmellRange: 55
+  AwarenessToFlee: 1
+  Alertness: 1.2
+  FleeTime: {x: 5, y: 8}
+  AttackDamage: 36
+  AttackRange: 2.2
+  AttackCooldown: 1.7
+  AttackWindup: 0.38
+  Knockback: 10
+  ChargeSpeedMul: 0.95
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 34
+  FleeHealth: 0.25
+  AttackStyle: 1
+  VoicePitch: 0.9
+  Roars: 1
+  TrackKind: 1
+  TrackSize: 1.3

@@ -1,0 +1,61 @@
+var kit = Primal.Gameplay.PrimalHandsKit.Load();
+string outDir = "D:/unity oyun/primal/Captures/agents/grip15b/s2/";
+System.IO.Directory.CreateDirectory(outDir);
+var spawn = GameObject.Find("PlayerSpawn");
+Vector3 eye = spawn.transform.position + Vector3.up * 1.62f;
+Quaternion look = Quaternion.Euler(4f, spawn.transform.eulerAngles.y + 15f, 0f);
+var sb = new System.Text.StringBuilder();
+// variants: palmX palmY palmZ thumbOpp thumbSpread thumbBend mcp mid tip stagger scale adduct
+float[][] V = VARIANTS;
+string[] S = STATES;   // "name:state:t:variantIndexStart:variantIndexEnd:w:h"
+float[][] T = TOSSV;   // openAt openLen adduct palmIn awayX awayY awayZ fist
+foreach (string spec in S)
+{
+  string[] a = spec.Split(':');
+  string state = a[1]; float t = float.Parse(a[2], System.Globalization.CultureInfo.InvariantCulture);
+  int v0 = int.Parse(a[3]), v1 = int.Parse(a[4]); int w = int.Parse(a[5]), h = int.Parse(a[6]);
+  bool toss = a[0].StartsWith("T");
+  for (int vi = v0; vi <= v1; vi++)
+  {
+    var root = new GameObject("~GripPrev") { hideFlags = HideFlags.HideAndDontSave };
+    var camGo = new GameObject("~GripPrevCam") { hideFlags = HideFlags.HideAndDontSave };
+    camGo.transform.SetParent(root.transform, false);
+    camGo.transform.SetPositionAndRotation(eye, look);
+    var cam = camGo.AddComponent<Camera>();
+    cam.fieldOfView = 74f; cam.nearClipPlane = 0.05f; cam.farClipPlane = 1500f; cam.enabled = false;
+    var main = Camera.main;
+    if (main != null) { cam.clearFlags = main.clearFlags; cam.backgroundColor = main.backgroundColor; cam.cullingMask = main.cullingMask | (1 << Primal.Gameplay.PrimalLayers.Player); }
+    var thrGo = new GameObject("~GripPrevThr") { hideFlags = HideFlags.HideAndDontSave };
+    thrGo.transform.SetParent(root.transform, false);
+    thrGo.SetActive(false);
+    var thr = thrGo.AddComponent<Primal.Gameplay.PrimalSpearThrower>();
+    thr.Hands = kit;
+    thr.SpearModel = AssetDatabase.LoadAssetAtPath<GameObject>("Assets/_Game/Art/Models/Actors/Spear.fbx");
+    if (!toss && vi >= 0) {
+      float[] p = V[vi];
+      thr.LeftHoldPalm = new Vector3(p[0], p[1], p[2]); thr.LeftHoldThumbOpp = p[3]; thr.LeftHoldThumbSpread = p[4];
+      thr.LeftHoldThumbBend = p[5]; thr.LeftHoldMcp = p[6]; thr.LeftHoldWrapMid = p[7]; thr.LeftHoldWrapTip = p[8];
+      thr.LeftHoldWrapStagger = p[9]; thr.LeftHoldScale = p[10]; thr.LeftHoldAdduct = p[11];
+    }
+    if (toss && vi >= 0) {
+      float[] q = T[vi];
+      thr.TossOpenAt = q[0]; thr.TossOpenLen = q[1]; thr.TossAdduct = q[2]; thr.TossPalmIn = q[3];
+      thr.TossHandAway = new Vector3(q[4], q[5], q[6]); thr.TossFist = q[7];
+    }
+    var rt = new RenderTexture(w, h, 24, RenderTextureFormat.ARGB32) { antiAliasing = 4 };
+    cam.targetTexture = rt;
+    var tex = new Texture2D(w, h, TextureFormat.RGB24, false);
+    try {
+      thr.PreviewPose(cam, state, t);
+      foreach (var tr in camGo.GetComponentsInChildren<Transform>(true)) tr.gameObject.hideFlags = HideFlags.HideAndDontSave;
+      cam.Render();
+      RenderTexture.active = rt; tex.ReadPixels(new Rect(0, 0, w, h), 0, 0); tex.Apply(); RenderTexture.active = null;
+      string f = outDir + a[0] + "_" + vi + ".png";
+      System.IO.File.WriteAllBytes(f, tex.EncodeToPNG()); sb.Append(a[0] + "_" + vi + " ");
+    } finally {
+      thr.PreviewCleanup(); cam.targetTexture = null;
+      UnityEngine.Object.DestroyImmediate(rt); UnityEngine.Object.DestroyImmediate(tex); UnityEngine.Object.DestroyImmediate(root);
+    }
+  }
+}
+return sb.ToString();

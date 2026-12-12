@@ -1,0 +1,43 @@
+<string>:303: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+01:40.641  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Gastornis_side.png'
+01:40.781  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Gastornis_34.png'
+02:18.641  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Megaloceros_side.png'
+02:18.781  render           | Saved: 'D:\unity oyun\primal\Captures\blender\Megaloceros_34.png'
+  ucgen butcesi Gastornis: govde=18000 parca=2184 kilit~6900 -> govde 13916
+  kilit butcesi: govde=13916 diger~3280 kilit=160 x 112 -> p=0.33
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Warning: Bone Heat Weighting: failed to find solution for one or more bones
+  agirliksiz nokta duzeltildi: 6960
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Gastornis.fbx'
+(bpy.data.armatures['Gastornis_arm'], 'POSE')
+export finished in 3.2138 sec.
+  ucgen butcesi Megaloceros: govde=24000 parca=10256 kilit~6900 -> govde 9000
+  kilit butcesi: govde=9000 diger~17328 kilit=62 x 128 -> p=0.76
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+  agirliksiz nokta duzeltildi: 0
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Creatures/Megaloceros.fbx'
+(bpy.data.armatures['Megaloceros_arm'], 'POSE')
+export finished in 0.0629 sec.
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

@@ -1,0 +1,6 @@
+-
+LeftHoldPalm=-0.7,-0.6,0
+LeftHoldPalm=-0.7,-0.6,0 LeftHoldWrapTip=30
+LeftHoldWrapTip=30 LeftHoldWrapMid=50
+LeftHoldPalm=-0.7,-0.6,0 LeftHoldAdduct=35
+LeftHoldPalm=-0.85,-0.3,0 LeftHoldWrapMid=50 LeftHoldWrapTip=35

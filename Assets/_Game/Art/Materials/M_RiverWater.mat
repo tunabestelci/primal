@@ -1,0 +1,55 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: M_RiverWater
+  m_Shader: {fileID: 4800000, guid: 8a0707f1fc16a3f4cbb6c182ec34f16b, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords:
+  - _FLOWMODE_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs: []
+    m_Ints: []
+    m_Floats:
+    - _Clarity: 0.82
+    - _DepthDeep: 3.2
+    - _DepthMid: 1.1
+    - _FlowFoam: 0.9
+    - _FlowMode: 1
+    - _FlowRippleScale: 0.55
+    - _FoamDistance: 0.32
+    - _FoamNoiseScale: 1.4
+    - _FoamSpeed: 0.6
+    - _FresnelPower: 4
+    - _Refraction: 0.03
+    - _ShoreFade: 0.08
+    - _ShoreTint: 0.35
+    - _SparkleScale: 2.2
+    - _SpecSize: 300
+    - _SpecStrength: 1.3
+    - _WaveAmp: 0
+    - _WaveLength: 14
+    - _WaveSpeed: 1.1
+    m_Colors:
+    - _DeepColor: {r: 0.07, g: 0.3, b: 0.38, a: 1}
+    - _FoamColor: {r: 1, g: 1, b: 1, a: 1}
+    - _HorizonColor: {r: 0.8, g: 0.88, b: 0.93, a: 1}
+    - _MidColor: {r: 0.16, g: 0.5, b: 0.52, a: 1}
+    - _ShallowColor: {r: 0.42, g: 0.78, b: 0.66, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

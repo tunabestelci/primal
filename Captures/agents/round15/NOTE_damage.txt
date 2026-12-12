@@ -1,0 +1,28 @@
+NOTE from damage (round 15) for blood: bleeding contract changes
+
+1) PrimalInjury.BleedPerHour: SAME meaning (fraction of the animal's blood volume lost per game hour, Blood01 units),
+   but the VALUES are now much smaller for big animals and wounds clot over minutes instead of seconds:
+   - per wound: rate = 0.75 * (120 kg / mass)^0.5 * zoneFactor * intensity^1.5   (intensity: 1 = good spear throw)
+     zoneFactor: head 0.35, neck 1.4, flank/chest 1.0, rump 0.8, upper leg 0.7, lower leg 0.35, tail 0.3-0.45
+   - clotting: rate decays exp(-t / tau), tau = 0.3 + 2.6 * (intensity*zone)^2 game hours (deep wound ~2.9 h = ~2.4 min real),
+     running: rate x1.45 and tau x1.5; low blood pressure: rate x (0.45 + 0.55 * Blood01).
+   Old: 11*sev^2 with tau 0.2 h, so almost every hit saturated BleedPerHour/0.25 = 1 for ~30 s then stopped.
+   Do NOT use BleedPerHour as a visual intensity: a Stegosaurus pouring 50 L/h has BleedPerHour ~0.12.
+
+2) NEW PrimalInjury.BleedVisual01 (0..1): how hard the wounds bleed relative to a fresh good body hit ON THIS ANIMAL
+   (size independent). Fresh good flank hit = 1 (running) / ~1 (resting), fades as it clots (over 1-3 minutes for deep
+   wounds, ~15-30 s for grazes). Head hits start ~0.35.
+   PrimalWounds.Bleed01 now = BleedVisual01 (was clamp01(BleedPerHour / 0.25)). Range unchanged 0..1, meaning unchanged
+   ("visual bleeding strength"), but it now lasts much longer after a deep hit and is lower for head/leg hits.
+
+3) NEW PrimalInjury.BleedLitersPerHour: absolute flow (blood volume ~7% of body mass). If you want the AMOUNT of blood
+   on the ground to scale with the animal (a mammoth bleeds more litres than a deer), use this:
+   good flank hit, running: wolf ~7 L/h, Hipparion ~10, Megaloceros ~21, Stegosaurus ~58, T-Rex ~71 L/h (1 game hour = 50 s).
+
+4) PrimalInjury.Blood01 unchanged (1 full, 0 = death by bleeding). Deaths are logged: "[PrimalInjury] <name> OLDU (bleed) ..."
+   and "[PrimalPrey] <name> OLDU (darbe ...)" / "(hayvan: ...)". PrimalInjury.LogWounds = false silences them.
+
+5) Spear wounds now sit exactly at the shaft's skin entry (PrimalWounds.Entry.cs). PrimalFx.BloodHit gets that point and
+   the dominant skin bone. If you bake skinned meshes yourself: in this Unity, SkinnedMeshRenderer.BakeMesh(mesh, true)
+   applies the renderer scale a SECOND time (bones already carry it). BakeMesh(mesh, false) + position + rotation is exact.
+   (PrimalBloodShots.cs:133 and PrimalButcher.cs:736 use BakeMesh(.., true) - check if you rely on it.)

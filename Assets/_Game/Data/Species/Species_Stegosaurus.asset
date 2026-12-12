@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Stegosaurus
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Stegosaurus
+  Description: Sirti plakalarla kapli; yukaridan gelen mizrak seker. Arkasini doner
+    ve dikenli kuyruguyla savurur.
+  Tier: 4
+  Value: 240
+  WeightKg: 5000
+  Prefab: {fileID: 1422289979469580547, guid: d3f25ac888655194d87572f535dec3f5, type: 3}
+  Rarity: 0.2
+  HerdSize: {x: 1, y: 3}
+  Herds: 2
+  ScaleRange: {x: 0.9, y: 1.05}
+  HomeBiomes: 0105
+  HomeRadius: 0
+  DrinkInterval: {x: 280, y: 480}
+  DrinkTime: {x: 12, y: 20}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0.15
+  MaxHealth: 420
+  HeadMultiplier: 2.5
+  Hide: 4
+  MaxHitFrac: 0.3
+  WalkSpeed: 1.1
+  RunSpeed: 5
+  WalkStride: 2.2
+  RunStride: 3.8
+  TurnSpeedRun: 100
+  Temper: 2
+  SightRange: 24
+  SightAngle: 220
+  HearingRange: 22
+  SmellRange: 0
+  AwarenessToFlee: 1.4
+  Alertness: 0.8
+  FleeTime: {x: 5, y: 8}
+  AttackDamage: 45
+  AttackRange: 6
+  AttackCooldown: 2.6
+  AttackWindup: 0.5
+  Knockback: 16
+  ChargeSpeedMul: 0.7
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 18
+  FleeHealth: 0
+  AttackStyle: 2
+  VoicePitch: 0.55
+  Roars: 0
+  TrackKind: 3
+  TrackSize: 0.8

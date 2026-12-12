@@ -1,0 +1,8 @@
+-
+LeftHoldElbow=-0.35,-0.9,-0.25
+LeftHoldElbow=-0.35,-0.9,-0.25 LeftHoldBend=80
+LeftHoldElbow=-0.55,-0.8,-0.2 LeftHoldBend=80
+LeftHoldElbow=-0.2,-0.95,0.1 LeftHoldBend=80
+LeftHoldPalm=-0.68,-0.6,0 LeftHoldElbow=-0.35,-0.9,-0.25 LeftHoldBend=80
+LeftHoldPalm=-0.68,-0.6,0 LeftHoldElbow=-0.35,-0.9,-0.25 LeftHoldBend=80 LeftHoldThumbSpread=0
+LeftHoldElbow=-0.35,-0.9,-0.25 LeftHoldBend=80 LeftAhead=0.3

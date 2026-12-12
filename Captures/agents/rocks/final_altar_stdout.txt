@@ -1,0 +1,12 @@
+shrine_altar HATA
+Traceback (most recent call last):
+  File "D:\unity oyun\primal\Tools\Blender\primal_rocks_run.py", line 48, in <module>
+    r = globals()[nm](int(arg)) if arg else globals()[nm]()
+                                            ~~~~~~~~~~~~~^^
+  File "<string>", line 490, in shrine_altar
+  File "<string>", line 451, in bake_ao
+AttributeError: 'NoneType' object has no attribute 'select_set'
+
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

@@ -1,0 +1,19 @@
+<string>:451: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Spire_2 stone[sandstone] 4096px texel=4.3mm cv=0.06 uvfill=0.55 bake 41s paint+nrm 75s
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Spire_2.fbx'
+export finished in 0.0197 sec.
+Spire_2 tris=4840
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

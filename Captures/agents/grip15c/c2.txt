@@ -1,0 +1,6 @@
+RaisedGrip.Palm=-0.8,-0.5,0.3 CatchGripShape=0.9 CatchWait=0.04,-0.07,0.1 TossOpenAt=0.7
+RaisedGrip.Palm=-0.8,-0.5,0.3 CatchGripShape=0.9 CatchWait=0.04,-0.07,0.1 TossOpenAt=0.7 RaisedGrip.Bend=65
+RaisedGrip.Palm=-0.8,-0.5,0.3 CatchGripShape=0.9 CatchWait=0.04,-0.07,0.1 TossOpenAt=0.7 RaisedGrip.Bend=65 RaisedGrip.Elbow=0.45,-0.85,-0.2
+RaisedGrip.Palm=-0.8,-0.5,0.3 CatchGripShape=0.9 CatchWait=0.04,-0.07,0.1 TossOpenAt=0.7 RaisedGrip.Bend=65 RaisedGrip.Elbow=0.2,-0.95,-0.2
+RaisedGrip.Palm=-0.8,-0.5,0.3 CatchGripShape=0.9 CatchWait=0.04,-0.07,0.1 TossOpenAt=0.7 RaisedGrip.Bend=65 RaisedGrip.Elbow=0.45,-0.85,-0.2 RaisedGrip.Pos=0.23,-0.09,0.37
+RaisedGrip.Palm=-0.8,-0.5,0.3 CatchGripShape=0.9 CatchWait=0.04,-0.07,0.1 TossOpenAt=0.7 RaisedGrip.Palm=-0.88,-0.35,0.3 RaisedGrip.Bend=65 RaisedGrip.Elbow=0.45,-0.85,-0.2

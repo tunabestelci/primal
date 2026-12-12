@@ -1,0 +1,19 @@
+<string>:451: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Basalt_1 stone[basalt] 2048px texel=10.6mm cv=0.17 uvfill=0.75 bake 11s paint+nrm 17s
+
+FBX export starting... 'D:/unity oyun/primal/Assets/_Game/Art/Models/Basalt_1.fbx'
+export finished in 0.0061 sec.
+Basalt_1 tris=1140
+Blender 5.2.3 LTS (hash e13b728c6880 built 2026-10-22 01:37:16)
+
+Blender quit

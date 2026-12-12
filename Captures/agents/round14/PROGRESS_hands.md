@@ -1,0 +1,3 @@
+# hands progress
+- Item 6 grip done (PrimalSpearThrower*.cs: HoldSlide/LeftAhead/LeftHold*, leftHold; stab uses both hands; DrawnGrip far back, DrawCurve, lean via PrimalPlayer.LeanPos/LeanEuler, shaft flex in PrimalViewmodel.shader). Edit renders ok (hands14/it3.png). Todo: play strip of charge->throw.
+- Item 4 works in play: PrimalButcher.CutPreview.cs (partial; split preview meshes, real Cut unchanged), PrimalCutAnim.cs (timeline, hand targets, lean), PrimalMeatPiece.PullOut, PrimalCarry.UpdateCut. Test tool Editor/PrimalHandsPlay.cs (Prep/Stand/Cut/Throw). Todo: polish camera/knife visibility, test tail/torso/mammoth, pause+resume.

@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Triceratops
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Triceratops
+  Description: 'Uc boynuzlu dev. Kemik yaka onden gelen mizragi sektirir: yandan
+    ya da arkadan vur. Kafayi indirip hucum eder.'
+  Tier: 4
+  Value: 260
+  WeightKg: 7000
+  Prefab: {fileID: 5210451171503814202, guid: fb060fbdba5ca624e9f909103b3c0909, type: 3}
+  Rarity: 0.2
+  HerdSize: {x: 1, y: 3}
+  Herds: 2
+  ScaleRange: {x: 0.9, y: 1.05}
+  HomeBiomes: 0400
+  HomeRadius: 0
+  DrinkInterval: {x: 280, y: 480}
+  DrinkTime: {x: 12, y: 20}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0.3
+  MaxHealth: 400
+  HeadMultiplier: 2
+  Hide: 4
+  MaxHitFrac: 0.3
+  WalkSpeed: 1.3
+  RunSpeed: 7
+  WalkStride: 2.5
+  RunStride: 5
+  TurnSpeedRun: 120
+  Temper: 2
+  SightRange: 30
+  SightAngle: 220
+  HearingRange: 24
+  SmellRange: 35
+  AwarenessToFlee: 1.3
+  Alertness: 0.9
+  FleeTime: {x: 5, y: 8}
+  AttackDamage: 50
+  AttackRange: 5
+  AttackCooldown: 2.4
+  AttackWindup: 0.55
+  Knockback: 18
+  ChargeSpeedMul: 1.2
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 24
+  FleeHealth: 0
+  AttackStyle: 0
+  VoicePitch: 0.5
+  Roars: 1
+  TrackKind: 3
+  TrackSize: 0.8

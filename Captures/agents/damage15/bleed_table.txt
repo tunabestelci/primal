@@ -1,0 +1,24 @@
+Bleed-out time (real time; 1 game hour = 50 s). Good spear throw (speed 80%), wounds at t=0, animal RUNNING unless noted.
+HP-kill = the hits already take all HP (no bleeding needed); never = survives (clots).
+body = flank/chest (Spine zone), head = Head zone, neck = Neck1. Before = round 14 model, After = round 15.
+
+species              kg   HP | BEFORE body 1/2/3         | BEFORE head 1/2/3         || AFTER body 1/2/3/4                | AFTER head 1/2/3          | neck 1   | rest body 1/2    | L/h(1 body,run)
+Compsognathus         4   20 | HP-kill / HP-kill / HP-kill| HP-kill / HP-kill / HP-kill|| HP-kill / HP-kill / HP-kill / HP-kill| HP-kill / HP-kill / HP-kill| HP-kill  | HP-kill / HP-kill| 0,0
+Velociraptor         20  105 | 4s / HP-kill / HP-kill    | HP-kill / HP-kill / HP-kill|| 28s / HP-kill / HP-kill / HP-kill | HP-kill / HP-kill / HP-kill| 20s      | 43s / HP-kill    | 3,9
+DireWolf             65  110 | 5s / HP-kill / HP-kill    | HP-kill / HP-kill / HP-kill|| 52s / HP-kill / HP-kill / HP-kill | HP-kill / HP-kill / HP-kill| 36s      | 90s / HP-kill    | 7,1
+Hipparion           120   60 | 3s / HP-kill / HP-kill    | HP-kill / HP-kill / HP-kill|| 74s / HP-kill / HP-kill / HP-kill | HP-kill / HP-kill / HP-kill| HP-kill  | 2,4min / HP-kill | 9,6
+Protoceratops       150   85 | 3s / HP-kill / HP-kill    | 3s / HP-kill / HP-kill    || 87s / HP-kill / HP-kill / HP-kill | never / HP-kill / HP-kill | 58s      | 3,0min / HP-kill | 10,6
+Smilodon            300  140 | 7s / 3s / HP-kill         | 3s / HP-kill / HP-kill    || 2,2min / 56s / HP-kill / HP-kill  | never / HP-kill / HP-kill | 86s      | never / 100s     | 15,2
+Gastornis           350  150 | 8s / 4s / HP-kill         | 3s / HP-kill / HP-kill    || 2,5min / 62s / HP-kill / HP-kill  | never / HP-kill / HP-kill | 95s      | never / 112s     | 16,5
+Entelodon           400  170 | 12s / 5s / HP-kill        | 4s / HP-kill / HP-kill    || 2,8min / 68s / HP-kill / HP-kill  | never / HP-kill / HP-kill | 105s     | never / 2,1min   | 17,3
+CaveBear            500  360 | never / 22s / 11s         | 10s / 4s / 3s             || 3,5min / 81s / 50s / 36s          | never / never / never     | 2,1min   | never / 2,7min   | 18,7
+Megaloceros         600  150 | 9s / 4s / HP-kill         | 3s / HP-kill / HP-kill    || 3,9min / 87s / HP-kill / HP-kill  | never / HP-kill / HP-kill | 2,3min   | never / 3,0min   | 21,2
+Glyptodon          1500  200 | 18s / 7s / 4s             | 3s / HP-kill / HP-kill    || never / 2,7min / 94s / HP-kill    | never / HP-kill / HP-kill | never    | never / never    | 33,0
+WoollyRhino        2500  380 | never / 27s / 13s         | 15s / 6s / 4s             || never / 4,5min / 2,3min / 95s     | never / never / never     | never    | never / never    | 41,2
+Parasaurolophus    2500  300 | never / 15s / 8s          | 10s / 4s / 3s             || never / 4,3min / 2,3min / 93s     | never / never / never     | never    | never / never    | 41,9
+Megatherium        4000  400 | never / 31s / 14s         | 17s / 6s / 4s             || never / never / 3,3min / 2,2min   | never / never / never     | never    | never / never    | 52,1
+Stegosaurus        5000  420 | never / 37s / 15s         | 9s / 4s / 3s              || never / never / 4,0min / 2,5min   | never / never / never     | never    | never / never    | 58,2
+Mammoth            6000  560 | never / never / 30s       | 39s / 10s / 6s            || never / never / never / 3,0min    | never / never / never     | never    | never / never    | 62,7
+Ankylosaurus       6000  380 | never / 29s / 14s         | 16s / 6s / 4s             || never / never / never / 3,0min    | never / never / never     | never    | never / never    | 62,7
+Triceratops        7000  400 | never / 31s / 14s         | 17s / 6s / 4s             || never / never / never / 3,3min    | never / never / never     | never    | never / never    | 68,9
+TRex               8000  640 | never / never / 57s       | 33s / 10s / 6s            || never / never / never / 4,0min    | never / never / never     | never    | never / never    | 71,2

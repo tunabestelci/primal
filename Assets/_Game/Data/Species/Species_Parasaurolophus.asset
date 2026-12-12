@@ -1,0 +1,67 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0a45c718ac28b142b77730a9f19417e, type: 3}
+  m_Name: Species_Parasaurolophus
+  m_EditorClassIdentifier: Assembly-CSharp::Primal.Gameplay.PreySpecies
+  DisplayName: Parasaurolophus
+  Description: 'Boru ibikli otcul dinozor. Surusu birbirini uyarir; kacarken yolundaki
+    her seyi ezer. Agirdir: ekip ya da kasaplik gerekir.'
+  Tier: 3
+  Value: 110
+  WeightKg: 2500
+  Prefab: {fileID: 5435159063821528859, guid: a2e076f1245583f4eae4a842f3243c90, type: 3}
+  Rarity: 0.45
+  HerdSize: {x: 3, y: 5}
+  Herds: 2
+  ScaleRange: {x: 0.9, y: 1.08}
+  HomeBiomes: 0601
+  HomeRadius: 0
+  DrinkInterval: {x: 220, y: 400}
+  DrinkTime: {x: 12, y: 20}
+  SingleFile: 1
+  Diel: 0
+  LieDownChance: -1
+  Hunts: 0
+  PreyWeight: {x: 2, y: 600}
+  HuntInterval: {x: 80, y: 170}
+  Territorial: 0
+  MaxHealth: 300
+  HeadMultiplier: 2
+  Hide: 3
+  MaxHitFrac: 0
+  WalkSpeed: 1.6
+  RunSpeed: 9
+  WalkStride: 2
+  RunStride: 4.5
+  TurnSpeedRun: 160
+  Temper: 1
+  SightRange: 50
+  SightAngle: 280
+  HearingRange: 28
+  SmellRange: 0
+  AwarenessToFlee: 1
+  Alertness: 1.1
+  FleeTime: {x: 8, y: 12}
+  AttackDamage: 0
+  AttackRange: 3
+  AttackCooldown: 2
+  AttackWindup: 0
+  Knockback: 10
+  ChargeSpeedMul: 1
+  ChargeTime: {x: 6, y: 10}
+  AggroRange: 30
+  FleeHealth: 1
+  AttackStyle: 3
+  VoicePitch: 0.5
+  Roars: 1
+  TrackKind: 2
+  TrackSize: 0.85
